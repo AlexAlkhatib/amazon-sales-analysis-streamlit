@@ -1,25 +1,18 @@
-# 🎈 Blank app template
+# 📦 Amazon Sales Analysis
 
-A simple Streamlit app template for you to modify!
+Tableau de bord Streamlit pour analyser les ventes Amazon : indicateurs clés, ventes par catégorie, par statut, par mode de livraison, et export Excel des résultats.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Lancer l'application en local
 
-### How to run it on your own machine
-
-Prerequisite: install `uv` if you don't already have it.
-
-```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
 ```
 
-1. Sync the dependencies
+Application en ligne : https://amazon-sales-analysis-app.streamlit.app/
 
-   ```
-   $ uv sync
-   ```
+## Déployer sur Streamlit Community Cloud
 
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+1. Pousser le projet sur GitHub.
+2. Sur Streamlit Community Cloud, créer une application avec `streamlit_app.py` comme fichier principal.
+3. Streamlit installe les dépendances depuis `requirements.txt`.
