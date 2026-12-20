@@ -205,6 +205,7 @@ total_sales_shipandfulfil = (
     .sort_values("Amount", ascending=False)
 )
 
+# Renommer Courier Status en Shipment
 total_sales_shipandfulfil = total_sales_shipandful.rename(
     columns={"Courier Status": "Shipment"}
 )
