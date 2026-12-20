@@ -206,7 +206,7 @@ total_sales_shipandfulfil = (
 )
 
 # Renommer Courier Status en Shipment
-total_sales_shipandfulfil = total_sales_shipandful.rename(
+total_sales_shipandfulfil = total_sales_shipandfulfil.rename(
     columns={"Courier Status": "Shipment"}
 )
 
